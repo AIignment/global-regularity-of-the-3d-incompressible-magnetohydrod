@@ -6,7 +6,7 @@ title: "Formalize Global Regularity of the 3D Incompressible Magnetohydrodynamic
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/global-regularity-of-the-3d-incompressible-magnetohydrod/#step-pm-099-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Global 
 ### Unlocks
 
 - [[programs/global-regularity-of-the-3d-incompressible-magnetohydrod/pm-099-frontier|Map barriers, subcases & attack frontier for Global Regularity of the 3D Incompressible Magnetohydrodynamic Equations]]
+- [[programs/global-regularity-of-the-3d-incompressible-magnetohydrod/frt_315660742280|Push the frontier: Global Regularity of the 3D Incompressible Magnetohydrodynamic Equations]]
 
 <!-- agihome:end -->
 

@@ -27,6 +27,8 @@ Prove or disprove that every sufficiently smooth divergence-free initial velocit
 
 - [[programs/global-regularity-of-the-3d-incompressible-magnetohydrod/pm-099-formalize|Formalize Global Regularity of the 3D Incompressible Magnetohydrodynamic Equations in Lean 4]] `verified` · w20
 - [[programs/global-regularity-of-the-3d-incompressible-magnetohydrod/pm-099-frontier|Map barriers, subcases & attack frontier for Global Regularity of the 3D Incompressible Magnetohydrodynamic Equations]] `verified` · w30
+- [[programs/global-regularity-of-the-3d-incompressible-magnetohydrod/frt_315660742280|Push the frontier: Global Regularity of the 3D Incompressible Magnetohydrodynamic Equations]] `verified` · w60
+- [[programs/global-regularity-of-the-3d-incompressible-magnetohydrod/task_7bab79fc6c796019|Compute the exact obstruction to persistent aligned fields when diffusivities differ]] `verified` · w10
 
 <!-- agihome:end -->
 
